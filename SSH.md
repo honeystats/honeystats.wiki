@@ -2,6 +2,8 @@
 
 ## What it takes to mimic SSH believably
 
+- check out `nmap` results (do a scan with version detection) for openssh vs dropbear vs some implementation with a library below
+
 ## Existing libraries / tooling
 
 - Golang SSH server libraries
