@@ -32,6 +32,19 @@
 
 ### Web
 
+  IP addresses
+  
+  Source ports
+  
+  Country - use geoip processor in kibana on IP addresses
+  
+  Time of day
+  
+  Usernames - filter out injection attempts
+  
+  Passwords - filter out injection attempts
+
+  Injection vulnerability? - y/n
 
 ### FTP
 
