@@ -44,7 +44,11 @@
   
   Passwords - filter out injection attempts
 
-  Injection vulnerability? - y/n
+  Injection vulnerability? - yes/no
+
+  Packets?
+
+  Bytes?
 
 ### FTP
 
@@ -53,6 +57,11 @@
 
 
 ### possibilities if time
+
+  web - injection commands
+
+  log4j  
+
   connection length of time
   
   record keystrokes
