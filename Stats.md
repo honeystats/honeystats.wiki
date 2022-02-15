@@ -50,6 +50,8 @@
 
   Bytes?
 
+  self.path - (from url)
+
 ### FTP
 
 
