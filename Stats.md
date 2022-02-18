@@ -52,7 +52,13 @@
 
   self.path - (from url)
 
-  browser/language info?
+  origin/referer - header info
+
+  Accept-Language - header info
+
+  User-Agent - header info
+
+  Host - header info
 
 ### FTP
 
