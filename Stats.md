@@ -52,6 +52,8 @@
 
   self.path - (from url)
 
+  browser/language info?
+
 ### FTP
 
 
