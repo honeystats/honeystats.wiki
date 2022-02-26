@@ -3,4 +3,4 @@
 * * Performed upgrade
 
 ## Kibana How-To Training Series
-*https://www.elastic.co/videos/training-how-to-series-stack
+https://www.elastic.co/videos/training-how-to-series-stack
