@@ -32,15 +32,25 @@
 
 ### Web
 "@timestamp": timestamp, iso format yyyy-mm-dd hh-mm-ss
+
 "action": type of HTTP method, "get" or "post"
+
 "fields":
+
    "ip": source ip address
+
    "port": source port
+
    "url path": section of URL after domain name, only available for GET right now
+
    "time": time according to server, might remove
+
    "username": everything that was typed into the username field, POST only
+
    "password": everything that was typed into the password field, POST only
+
    "sql": information on potential sql injection attempt, POST only
+
       "sql_injection": True if there was a sql injection attempt, False if not
       "username_injection": True if sql injection attempt in username field, False if not
       "password_injection": True if sql injection attempt in password field, False if not
