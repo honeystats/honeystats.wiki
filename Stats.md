@@ -36,10 +36,8 @@
 "action": type of HTTP method, "get" or "post"
 
 "fields":
-
-   "ip": source ip address
-
-   "port": source port
+      "ip": source ip address
+      "port": source port
 
    "url path": section of URL after domain name, only available for GET right now
 
