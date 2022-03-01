@@ -59,8 +59,10 @@
       "sql_error_sent": error returned, field only available if there was a failed sql injection attempt
       "attempt": this is the sql injection attempt, will reflect username field or password field, password field if sql injection attempt in both, field only available if there was an attempt
    "parameter_injection": information on potential parameter injection attempt, POST only
+
       "attempt": True if there was a parameter injection attempt, False if not
       "injection_string": injected string/command, empty string if "attempt" is False
+
    "headers": header information, will parse for usability later, POST only
 
   IP addresses
