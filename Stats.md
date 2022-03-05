@@ -37,8 +37,8 @@
 
 - "fields":
       
-   * "ip": source ip address
-   * "port": source port
+   * "sourceIP": source ip address
+   * "sourcePort": source port
    * "url path": section of URL after domain name, only available for GET right now
    * "time": time according to server, might remove
    * "username": everything that was typed into the username field, POST only
