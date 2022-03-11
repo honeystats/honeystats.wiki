@@ -62,21 +62,24 @@
 
    * "headers": header information, POST only
    * "parsed_headers": header information parsed for usability, POST only
-      - "device": Device data
-         * "brand":
-         * "family":
-         * "model":
-      - "os": OS data
-         * "family":
-         * "major":
-         * "minor":
-         * "patch":
-      - "string": user agent string, same as above
-      - "user_agent": Browser data
-         * "family":
-         * "major":
-         * "minor":
-         * "patch":
+      - "languages": list of languages 
+      - "user_agent": parsed user agent fields
+         * "device": Device data
+            - "brand": device brand
+            - "family": device family
+            - "model": device model
+         * "os": OS data
+            - "family": operating system name
+            - "major":
+            - "minor":
+            - "patch": patch number
+            - "patch_minor": null
+         * "string": user agent string, same as above
+         * "user_agent": Browser data
+            - "family": name of browser used (may mention if mobile version is used)
+            - "major":
+            - "minor":
+            - "patch": patch number
 
   
   Country - use geoip processor in kibana on IP addresses
