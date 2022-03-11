@@ -60,7 +60,23 @@
       - "attempt": True if there was a command injection attempt, False if not
       - "injection_string": injected string/command, empty string if "attempt" is False
 
-   * "headers": header information, will parse for usability later, POST only
+   * "headers": header information, POST only
+   * "parsed_headers": header information parsed for usability, POST only
+      - "device": Device data
+         * "brand":
+         * "family":
+         * "model":
+      - "os": OS data
+         * "family":
+         * "major":
+         * "minor":
+         * "patch":
+      - "string": user agent string, same as above
+      - "user_agent": Browser data
+         * "family":
+         * "major":
+         * "minor":
+         * "patch":
 
   
   Country - use geoip processor in kibana on IP addresses
