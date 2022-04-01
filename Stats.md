@@ -63,6 +63,8 @@
    * "headers": header information, POST only
    * "parsed_headers": header information parsed for usability, POST only
       - "languages": list of languages 
+      - "proxy": is there a proxy used? true if X-Forwarded-For header is set and not equal to ip, false otherwise (may contain false negatives)
+      - "proxy_ip": IP address of proxy, only exists if "proxy"==True
       - "user_agent": parsed user agent fields
          * "device": Device data
             - "brand": device brand
