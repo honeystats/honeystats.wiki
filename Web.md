@@ -4,7 +4,6 @@
 ## A Fake Website To Lure Attackers In
 The customer-facing web interface is created using HTML and CSS. The framework is created in Python3 using SimpleRequestHandler of the http.server library. The website mimics an Admin Console to a protected network with username and password text fields, which can be exploited by potential attackers. We maintain logs for every login attempt into the Admin Console. The logs record various information like username, password, injection attempts and information from the http response.
 
-insert image of the website
 
 
 ## Fake Vulnerabilities On The Website
